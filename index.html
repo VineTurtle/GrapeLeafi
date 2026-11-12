@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>葡叶酱的温暖小窝 · 葡园里的小小家</title>
+    <meta name="description" content="葡叶酱的温暖小窝——葡园管理者葡叶酱的小家。这里有角色生日提醒、写真集，以及葡家伙伴们的日常。">
+    <meta name="theme-color" content="#6c3f6b">
+    <link rel="canonical" href="https://leafi.grapeleafi.top/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="葡叶酱的温暖小窝">
+    <meta property="og:title" content="葡叶酱的温暖小窝 · 葡园里的小小家">
+    <meta property="og:description" content="葡园管理者葡叶酱的小家：角色生日提醒、写真集与葡家伙伴们的日常。">
+    <meta property="og:url" content="https://leafi.grapeleafi.top/">
+    <meta property="og:image" content="https://leafi.grapeleafi.top/Resources/images/leafi-summer.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="Resources/images/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="Resources/images/apple-touch-icon.png">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="JS/site.js" defer></script>
+    <script src="JS/countdown.js" defer></script>
+    <script src="JS/birthday.js" defer></script>
+    <script src="JS/live2d.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "葡叶酱的温暖小窝",
+      "url": "https://leafi.grapeleafi.top/",
+      "description": "葡园管理者葡叶酱的小家：角色生日提醒、写真集与葡家伙伴们的日常。",
+      "inLanguage": "zh-CN",
+      "isPartOf": { "@type": "WebSite", "name": "藤栖龟舍 VineTurtle Studio", "url": "https://grapeleafi.top/" }
+    }
+    </script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div id="site-header"></div>
+
+<header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+            <img src="Resources/images/logo.png" alt="葡叶酱的温暖小窝">
+            <span class="brand-text">葡叶酱的温暖小窝</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开菜单">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="主导航">
+            <a href="index.html" aria-current="page">首页</a>
+            <a href="GrapeHome/index.html">葡家介绍</a>
+            <a href="AboutUs/index.html">关于我们</a>
+            <a href="ContactUs/index.html">联系我们</a>
+            <a class="nav-out" href="https://grapeleafi.top/" target="_blank" rel="noopener">藤栖龟舍</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero">
+        <div class="wrap hero-grid">
+            <div class="hero-copy">
+                <p class="eyebrow">🌿 葡园 · 夏日 · 小小的家</p>
+                <h1>欢迎来到<br><span class="accent">葡叶酱的温暖小窝</span></h1>
+                <p class="hero-lead">这里是葡园管理者葡叶酱的小家。记录角色生日、写真与葡家伙伴们的日常，也欢迎你一起进来坐坐。</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="GrapeHome/index.html">🍇 认识葡叶酱</a>
+                    <a class="btn btn-ghost" href="#birthdays">🎂 看看最近的生日</a>
+                </div>
+            </div>
+            <div class="hero-media">
+                <img src="Resources/images/leafi-summer.jpg" alt="葡叶酱坐在葡萄架下的木椅上" width="1400" height="933" fetchpriority="high">
+                <span class="hero-tag">🍃 夏天、葡萄和一点点微风</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="wrap">
+            <div class="countdown-card reveal" data-countdown>
+                <div>
+                    <p class="countdown-kicker">Next anniversary</p>
+                    <h2 class="countdown-title" data-cd-title>四季键子建群纪念日</h2>
+                    <p class="countdown-sub" data-cd-sub>距离盛大庆典还有 12 月 6 日</p>
+                </div>
+                <div class="countdown-value" data-cd-value>
+                    <span class="num" data-cd-num>--</span>
+                    <span class="unit" data-cd-unit>天</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="birthdays">
+        <div class="wrap">
+            <div class="card reveal">
+                <div class="section-head">
+                    <h2 class="section-title"><span class="emoji">🎂</span>角色生日提醒</h2>
+                    <span class="section-note" data-birthday-note>正在读取生日数据…</span>
+                </div>
+                <div class="birthday-grid" id="birthday-list">
+                    <div class="birthday-empty">加载中，请稍候…</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="wrap">
+            <div class="card reveal">
+                <div class="section-head">
+                    <h2 class="section-title"><span class="emoji">🍃</span>葡叶酱写真集</h2>
+                    <span class="section-note">软萌可爱的葡园管理者，每天都元气满满</span>
+                </div>
+                <div class="gallery-grid">
+                    <figure class="figure">
+                        <img src="Resources/images/leafi-summer.jpg" alt="葡叶酱坐在葡萄架下的木椅上" width="1400" height="933" loading="lazy">
+                        <figcaption>夏日的葡萄架下，风里都是甜味。</figcaption>
+                    </figure>
+                    <figure class="figure">
+                        <img src="Resources/images/leafi-friends.jpg" alt="夜色中，葡叶酱站在亮着灯的小路上" width="848" height="698" loading="lazy">
+                        <figcaption>夜色里的小路，灯一盏一盏亮起来。</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="wrap">
+            <div class="card reveal">
+                <div class="section-head">
+                    <h2 class="section-title"><span class="emoji">🔗</span>一起玩耍</h2>
+                    <span class="section-note">想第一时间看到新动态，可以从这里找到我们</span>
+                </div>
+                <div class="link-grid">
+                    <a class="link-card" href="https://b23.tv/jb0OPXA" target="_blank" rel="noopener">
+                        <span class="link-icon">📺</span>
+                        <span class="link-text">
+                            <strong>葡叶酱的 B 站主页</strong>
+                            <span>关注获取日常动态</span>
+                        </span>
+                    </a>
+                    <button class="link-card" type="button" data-qr="qq-qr" aria-controls="qq-qr">
+                        <span class="link-icon">📱</span>
+                        <span class="link-text">
+                            <strong>加入 QQ 群</strong>
+                            <span>群号 655026004 · 点击查看二维码</span>
+                        </span>
+                        <span class="qr-pop" id="qq-qr" hidden>
+                            <img src="Resources/images/qq-group.jpg" alt="QQ 群二维码" width="560" height="996">
+                            <small>扫码加入葡家小窝</small>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap footer-inner">
+        <a class="footer-brand" href="index.html">
+            <img src="Resources/images/logo.png" alt="">
+            葡叶酱的温暖小窝
+        </a>
+        <nav class="footer-links" aria-label="页脚导航">
+            <a href="GrapeHome/index.html">葡家介绍</a>
+            <a href="AboutUs/index.html">关于我们</a>
+            <a href="Documentation/index.html">更新记录</a>
+            <a href="https://grapeleafi.top/" target="_blank" rel="noopener">藤栖龟舍</a>
+        </nav>
+        <p class="footer-copy">🍇 版权所有 © <span data-year>2026</span> By SeasonedTurtle · 用爱守护每一个温暖瞬间</p>
+    </div>
+</footer>
+</body>
+</html>
