@@ -1,3 +1,17 @@
+<div align="center">
+
+🍇 **葡叶酱 · VineTurtle Studio**
+
+# GrapeLeafi
+
+葡园管理者葡叶酱的个人小窝（纯静态站点）
+
+`静态网站` · `现役` · `HTML / CSS / JS`
+
+</div>
+
+---
+
 # 葡叶酱的温暖小窝
 
 葡园管理者葡叶酱的小家。纯静态站点，无构建步骤，直接部署到 GitHub Pages。
